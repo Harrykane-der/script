@@ -44,14 +44,14 @@
         "type": "tls",
         "server": "dns.google",
         "server_port": 853,
-        "domain_resolver": "dns_hosts"
+        "detour": "🚀 Proxy"
       },
       {
         "tag": "dns_adguard",
         "type": "quic",
         "server": "unfiltered.adguard-dns.com",
         "server_port": 8853,
-        "domain_resolver": "dns_hosts"
+        "detour": "🚀 Proxy"
       },
       {
         "tag": "dns_direct",
