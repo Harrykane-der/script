@@ -123,6 +123,7 @@ dns:
   fake-ip-ttl: 1
   fake-ip-filter-mode: rule
   fake-ip-filter:
+    - RULE-SET,game_domain,real-ip
     - RULE-SET,fakeip-filter_cn_domain,real-ip
     - RULE-SET,fakeip-filter_!cn_domain,real-ip
     - RULE-SET,direct_emby_domain,fake-ip
@@ -133,19 +134,19 @@ dns:
     - quic://223.5.5.5:853
   nameserver:
     - quic://unfiltered.adguard-dns.com:8853#Proxy
-    - https://dns.google/dns-query#Proxy
+    - tls://dns.google:853#Proxy
   nameserver-policy:
     "rule-set:game_domain":
       - quic://unfiltered.adguard-dns.com:8853#Games
-      - https://dns.google/dns-query#Games
+      - tls://dns.google:853#Games
 
     "rule-set:google_fcm_domain":
       - quic://unfiltered.adguard-dns.com:8853#FCM
-      - https://dns.google/dns-query#FCM
+      - tls://dns.google:853#FCM
 
     "rule-set:telegram_domain":
       - quic://unfiltered.adguard-dns.com:8853#Telegram
-      - https://dns.google/dns-query#Telegram
+      - tls://dns.google:853#Telegram
 
     "rule-set:adblock_domain":
       - rcode://success
@@ -155,31 +156,31 @@ dns:
 
     "rule-set:bilibili_domain":
       - quic://unfiltered.adguard-dns.com:8853#BiliBili
-      - https://dns.google/dns-query#BiliBili
+      - tls://dns.google:853#BiliBili
       - quic://dns.alidns.com:853#Direct
       - udp://211.138.180.2:53
 
     "rule-set:tiktok_domain":
       - quic://unfiltered.adguard-dns.com:8853#TikTok
-      - https://dns.google/dns-query#TikTok
+      - tls://dns.google:853#TikTok
       - quic://dns.alidns.com:853#Direct
       - udp://211.138.180.2:53
 
     "rule-set:ai_domain":
       - quic://unfiltered.adguard-dns.com:8853#AI
-      - https://dns.google/dns-query#AI
+      - tls://dns.google:853#AI
 
     "rule-set:pixiv_domain":
       - quic://unfiltered.adguard-dns.com:8853#Pixiv
-      - https://dns.google/dns-query#Pixiv
+      - tls://dns.google:853#Pixiv
 
     "rule-set:media_domain":
       - quic://unfiltered.adguard-dns.com:8853#Media
-      - https://dns.google/dns-query#Media
+      - tls://dns.google:853#Media
 
     "rule-set:proxy_emby_domain":
       - quic://unfiltered.adguard-dns.com:8853#Emby
-      - https://dns.google/dns-query#Emby
+      - tls://dns.google:853#Emby
 
     "rule-set:direct_emby_domain":
       - quic://dns.alidns.com:853#Direct
@@ -187,15 +188,15 @@ dns:
 
     "rule-set:github_domain":
       - quic://unfiltered.adguard-dns.com:8853#Github
-      - https://dns.google/dns-query#Github
+      - tls://dns.google:853#Github
 
     "rule-set:google_domain":
       - quic://unfiltered.adguard-dns.com:8853#Google
-      - https://dns.google/dns-query#Google
+      - tls://dns.google:853#Google
 
     "rule-set:google_cn_domain":
       - quic://unfiltered.adguard-dns.com:8853#Google
-      - https://dns.google/dns-query#Google
+      - tls://dns.google:853#Google
 
     "rule-set:cn_domain":
       - quic://dns.alidns.com:853#Direct
@@ -211,7 +212,7 @@ dns:
 
     "rule-set:fakeip-filter_!cn_domain":
       - quic://unfiltered.adguard-dns.com:8853#Proxy
-      - https://dns.google/dns-query#Proxy
+      - tls://dns.google:853#Proxy
 
   direct-nameserver-follow-policy: true
   direct-nameserver:
