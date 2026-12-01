@@ -30,6 +30,9 @@ tun:
   strict-route: true
   inet6-address:
     - fdfe:dcba:9876::1/126
+  iproute2-table-index: 2022
+  iproute2-rule-index: 9000
+  endpoint-independent-nat: true
 
 # ==================== 全局 Hosts ====================
 hosts:
@@ -120,68 +123,64 @@ dns:
   fake-ip-ttl: 1
   fake-ip-filter-mode: rule
   fake-ip-filter:
-    - RULE-SET,game_domain,real-ip
+    - RULE-SET,game_domain,fake-ip
     - RULE-SET,fakeip-filter_cn_domain,real-ip
     - RULE-SET,fakeip-filter_!cn_domain,real-ip
-    - RULE-SET,ai_domain,fake-ip
-    - RULE-SET,bilibili_domain,fake-ip
     - RULE-SET,direct_emby_domain,fake-ip
-    - RULE-SET,github_domain,fake-ip
-    - RULE-SET,google_cn_domain,fake-ip
-    - RULE-SET,google_domain,fake-ip
-    - RULE-SET,media_domain,fake-ip
-    - RULE-SET,proxy_emby_domain,fake-ip
-    - RULE-SET,pixiv_domain,fake-ip
-    - RULE-SET,tiktok_domain,fake-ip
-    - RULE-SET,twitter_domain,fake-ip
-    - MATCH,real-ip
+    - RULE-SET,google_fcm_domain,real-ip
+    - MATCH,fake-ip
   default-nameserver:
     - udp://211.138.180.2:53
-    - quic://106.54.11.55:853
-    - tls://120.53.53.53:853
     - quic://223.5.5.5:853
   nameserver:
     - quic://unfiltered.adguard-dns.com:8853#Proxy
-    - https://dns.google/dns-query#Proxy
+    - tls://dns.google:853#Proxy
   nameserver-policy:
     "rule-set:game_domain":
       - quic://unfiltered.adguard-dns.com:8853#Games
-      - https://dns.google/dns-query#Games
+      - tls://dns.google:853#Games
 
     "rule-set:google_fcm_domain":
       - quic://unfiltered.adguard-dns.com:8853#FCM
-      - https://dns.google/dns-query#FCM
+      - tls://dns.google:853#FCM
 
     "rule-set:telegram_domain":
       - quic://unfiltered.adguard-dns.com:8853#Telegram
-      - https://dns.google/dns-query#Telegram
+      - tls://dns.google:853#Telegram
 
     "rule-set:adblock_domain":
-      - rcode://success
+      - rcode://refused
+
+    "rule-set:ablock_domain":
+      - rcode://refused
 
     "rule-set:bilibili_domain":
       - quic://unfiltered.adguard-dns.com:8853#BiliBili
-      - https://dns.google/dns-query#BiliBili
+      - tls://dns.google:853#BiliBili
+      - quic://dns.alidns.com:853#Direct
+      - udp://211.138.180.2:53
 
     "rule-set:tiktok_domain":
       - quic://unfiltered.adguard-dns.com:8853#TikTok
-      - https://dns.google/dns-query#TikTok
+      - tls://dns.google:853#TikTok
+      - quic://dns.alidns.com:853#Direct
+      - udp://211.138.180.2:53
 
     "rule-set:ai_domain":
       - quic://unfiltered.adguard-dns.com:8853#AI
-      - https://dns.google/dns-query#AI
+      - tls://dns.google:853#AI
 
     "rule-set:pixiv_domain":
       - quic://unfiltered.adguard-dns.com:8853#Pixiv
-      - https://dns.google/dns-query#Pixiv
+      - tls://dns.google:853#Pixiv
 
     "rule-set:media_domain":
       - quic://unfiltered.adguard-dns.com:8853#Media
-      - https://dns.google/dns-query#Media
+      - tls://dns.google:853#Media
 
     "rule-set:proxy_emby_domain":
       - quic://unfiltered.adguard-dns.com:8853#Emby
-      - https://dns.google/dns-query#Emby
+      - tls://dns.google:853#Emby
 
     "rule-set:direct_emby_domain":
       - quic://dns.alidns.com:853#Direct
@@ -189,15 +188,15 @@ dns:
 
     "rule-set:github_domain":
       - quic://unfiltered.adguard-dns.com:8853#Github
-      - https://dns.google/dns-query#Github
+      - tls://dns.google:853#Github
 
     "rule-set:google_domain":
       - quic://unfiltered.adguard-dns.com:8853#Google
-      - https://dns.google/dns-query#Google
+      - tls://dns.google:853#Google
 
     "rule-set:google_cn_domain":
       - quic://unfiltered.adguard-dns.com:8853#Google
-      - https://dns.google/dns-query#Google
+      - tls://dns.google:853#Google
 
     "rule-set:cn_domain":
       - quic://dns.alidns.com:853#Direct
@@ -213,7 +212,7 @@ dns:
 
     "rule-set:fakeip-filter_!cn_domain":
       - quic://unfiltered.adguard-dns.com:8853#Proxy
-      - https://dns.google/dns-query#Proxy
+      - tls://dns.google:853#Proxy
 
   direct-nameserver-follow-policy: true
   direct-nameserver:
@@ -492,6 +491,7 @@ proxy-groups:
       - OTN_Auto
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/United_Nations.svg
 
+
   # ==================== 地区节点筛选组 ====================
   - name: Game_Node
     <<: *select
@@ -512,7 +512,7 @@ proxy-groups:
     <<: *select
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Germany.svg
-
+ 
   # ==================== 手动选择组 ====================
   - name: Game_Pick
     <<: *select
@@ -548,6 +548,7 @@ proxy-groups:
     <<: *select
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/United_Nations.svg
+
 
   # ==================== 自动测速组 ====================
   - name: Game_Auto
@@ -592,6 +593,7 @@ proxy-groups:
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/United_Nations.svg
 
+
   # ==================== 前置策略组 ====================
   - name: Game_HKG_Front
     <<: *select
@@ -623,6 +625,7 @@ proxy-groups:
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/WebRTC.svg
 
+
   # ==================== 直连组 ====================
   - name: Direct
     type: select
@@ -632,6 +635,7 @@ proxy-groups:
       - 🇨🇳 直连 | IPv4优先
       - 🇨🇳 直连 | IPv6优先
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/China.svg
+
 
 # ==================== Rule Providers ====================
 rule-anchor:
@@ -753,17 +757,17 @@ rule-providers:
 
   telegram_domain:
     <<: *domainmrs
-    url: https://v6.gh-proxy.org/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo-lite/geosite/telegram.mrs
+    url: https://v6.gh-proxy.org/https://github.com/MetaCubeX//meta-rules-dat/raw/refs/heads/meta/geo-lite/geosite/telegram.mrs
     path: ./ruleset/telegram_domain.mrs
 
   telegram_ip:
     <<: *ipmrs
-    url: https://v6.gh-proxy.org/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo-lite/geoip/telegram.mrs
+    url: https://v6.gh-proxy.org/https://github.com/MetaCubeX//meta-rules-dat/raw/refs/heads/meta/geo-lite/geoip/telegram.mrs
     path: ./ruleset/telegram_ip.mrs
 
   twitter_domain:
     <<: *domainmrs
-    url: https://v6.gh-proxy.org/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo-lite/geosite/twitter.mrs
+    url: https://v6.gh-proxy.org/https://github.com/MetaCubeX//meta-rules-dat/raw/refs/heads/meta/geo-lite/geosite/twitter.mrs
     path: ./ruleset/twitter_domain.mrs
 
   twitter_ip:
