@@ -78,7 +78,7 @@
       { "rule_set": ["cn_ip"], "action": "respond", "match_response": "dns_evaluate_local", "race": true },
       { "rule_set": ["cn_ip"], "action": "respond", "match_response": "dns_evaluate_alidns", "race": true },
       { "rule_set": ["cn_ip"], "action": "respond", "match_response": "dns_evaluate_google", "race": true },
-      { "rule_set": ["cn_ip"], "action": "respond", "match_response": "dnsdns_evaluate_adguard", "race": true },
+      { "rule_set": ["cn_ip"], "action": "respond", "match_response": "dns_evaluate_adguard", "race": true },
       { "query_type": ["A", "AAAA"], "action": "route", "server": "dns_fakeip", "rewrite_ttl": 1 }
     ],
     "optimistic": { "enabled": true, "timeout": "1d" },
