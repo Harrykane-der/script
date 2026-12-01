@@ -123,7 +123,7 @@ dns:
   fake-ip-ttl: 1
   fake-ip-filter-mode: rule
   fake-ip-filter:
-    - RULE-SET,game_domain,real-ip
+    - RULE-SET,game_domain,fake-ip
     - RULE-SET,fakeip-filter_cn_domain,real-ip
     - RULE-SET,fakeip-filter_!cn_domain,real-ip
     - RULE-SET,direct_emby_domain,fake-ip
@@ -149,10 +149,10 @@ dns:
       - tls://dns.google:853#Telegram
 
     "rule-set:adblock_domain":
-      - rcode://success
+      - rcode://refused
 
     "rule-set:ablock_domain":
-      - rcode://success
+      - rcode://refused
 
     "rule-set:bilibili_domain":
       - quic://unfiltered.adguard-dns.com:8853#BiliBili
