@@ -87,7 +87,7 @@
       { "type": "logical", "mode": "and", "rules": [ { "clash_mode": "Allow", "invert": true }, { "rule_set": "adblock" } ], "action": "reject" },
       { "rule_set": ["fakeip_filter_cn_domain", "google_fcm_domain"], "action": "route", "server": "dns_direct" },
       { "rule_set": ["fakeip_filter_!cn_domain"], "action": "route", "server": "dns_proxy" },
-      { "action": "evaluate", "server": "dns_direct", "tag": "dns_evaluate_direct", "client_subnet": "39.144.162.180" },
+      { "action": "evaluate", "server": "dns_direct", "tag": "dns_evaluate_direct" },
       { "action": "evaluate", "server": "dns_proxy", "tag": "dns_evaluate_proxy", "client_subnet": "39.144.162.180" },
       { "rule_set": ["cn_ip"], "action": "respond", "match_response": "dns_evaluate_direct", "race": true },
       { "rule_set": ["cn_ip"], "action": "respond", "match_response": "dns_evaluate_proxy", "race": true },
@@ -109,7 +109,6 @@
     {
       "tag": "tun-in",
       "type": "tun",
-      "interface_name": "tun0",
       "address": ["172.18.0.1/30", "fdfe:dcba:9876::1/126"],
       "mtu": 9000,
       "dns_mode": "hijack",
