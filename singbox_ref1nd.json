@@ -181,8 +181,6 @@
     "default_domain_resolver": "dns_direct",
     "rules": [
       { "port": [53, 853], "action": "hijack-dns" },
-      { "network": "icmp", "action": "resolve" },
-      { "network": "icmp", "action": "route", "outbound": "🇨🇳 Direct" },
       { "rule_set": ["telegram_domain", "telegram_ip"], "invert": true, "action": "sniff" },
       { "protocol": "dns", "action": "hijack-dns" },
       { "clash_mode": "Global", "action": "route", "outbound": "🚀 Proxy" },
@@ -205,12 +203,14 @@
       { "rule_set": ["google_domain", "google_cn_domain"], "action": "route", "outbound": "🌐 Google" },
       { "rule_set": ["cn_lite_domain", "direct_emby_domain"], "action": "route", "outbound": "🇨🇳 Direct" },
       { "inbound": ["mixed-in"], "action": "resolve", "match_only": true },
+      { "network": "icmp", "action": "resolve", "match_only": true },
+      { "network": "icmp", "action": "route", "outbound": "🇨🇳 Direct" },
       { "rule_set": ["cn_ip"], "action": "route", "outbound": "🇨🇳 Direct" },
       { "ip_is_private": true, "outbound": "🇨🇳 Direct" }
     ],
     "rule_set": [
       { "type": "remote", "tag": ["ai_domain", "cn_lite_domain", "cn_ip", "bilibili_domain", "direct_emby_domain", "fakeip_filter_cn_domain", "fakeip_filter_!cn_domain", "game_domain", "github_domain", "google_cn_domain", "google_domain", "google_fcm_domain", "media_domain", "pixiv_domain", "proxy_emby_domain", "telegram_domain", "telegram_ip", "tiktok_domain", "twitter_domain"], "format": "binary", "url": "https://v6.gh-proxy.org/https://github.com/Harrykane-der/ruleset-for-singbox-and-mihomo/raw/refs/heads/rule_set/{tag}.srs", "update_interval": "6h" },
-      { "type": "remote", "tag": ["adblock"], "format": "binary", "url": "https://v6.gh-proxy.org/https://github.com/Harrykane-der/dns-blocklists-sing-box/raw/refs/heads/rule-set/{tag}.srs", "update_interval": "6h" }
+      { "type": "remote", "tag": ["adblock_adguard"], "format": "binary", "url": "https://v6.gh-proxy.org/https://github.com/Harrykane-der/dns-blocklists-sing-box/raw/refs/heads/rule-set/{tag}.srs", "update_interval": "6h" }
     ],
     "default_domain_match_strategy": "prefer_fqdn",
     "auto_detect_interface": true,
