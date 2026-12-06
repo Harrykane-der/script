@@ -72,7 +72,7 @@
       { "rule_set": ["fakeip_filter_cn_domain", "google_fcm_domain"], "action": "route", "server": "dns_alidns" },
       { "rule_set": ["fakeip_filter_!cn_domain"], "action": "route", "server": "dns_google" },
       { "action": "evaluate", "server": "dns_local", "tag": "dns_evaluate_local" },
-      { "action": "evaluate", "server": "dns_alidns", "tag": "dns_evaluate_alidns", "client_subnet": "39.144.162.180" },
+      { "action": "evaluate", "server": "dns_alidns", "tag": "dns_evaluate_alidns" },
       { "action": "evaluate", "server": "dns_google", "tag": "dns_evaluate_google", "client_subnet": "39.144.162.180" },
       { "action": "evaluate", "server": "dns_adguard", "tag": "dns_evaluate_adguard", "client_subnet": "39.144.162.180" },
       { "rule_set": ["cn_ip"], "action": "respond", "match_response": "dns_evaluate_local", "race": true },
