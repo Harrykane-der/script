@@ -68,7 +68,7 @@
       { "clash_mode": "Global", "action": "route", "server": "dns_google" },
       { "clash_mode": "Direct", "action": "route", "server": "dns_alidns" },
       { "type": "logical", "mode": "or", "rules": [ { "package_name": ["jp.konami.pesam", "com.mojang.minecraft"] }, { "rule_set": ["game_domain"] } ], "action": "route", "server": "dns_fakeip", "rewrite_ttl": 1 },
-      { "type": "logical", "mode": "and", "rules": [ { "clash_mode": "Allow", "invert": true }, { "rule_set": ["ablock_domain", "adblock_domain"] } ], "action": "reject" },
+      { "type": "logical", "mode": "and", "rules": [ { "clash_mode": "Allow", "invert": true }, { "rule_set": "adblock" } ], "action": "reject" },
       { "rule_set": ["fakeip_filter_cn_domain", "google_fcm_domain"], "action": "route", "server": "dns_alidns" },
       { "rule_set": ["fakeip_filter_!cn_domain"], "action": "route", "server": "dns_google" },
       { "action": "evaluate", "server": "dns_local", "tag": "dns_evaluate_local" },
