@@ -29,21 +29,18 @@
       {
         "tag": "dns_local",
         "type": "udp",
-        "server": "211.138.180.2",
-        "server_port": 53
+        "server": "211.138.180.2"
       },
       {
         "tag": "dns_alidns",
         "type": "quic",
         "server": "dns.alidns.com",
-        "server_port": 853,
         "domain_resolver": "dns_hosts"
       },
       {
         "tag": "dns_google",
         "type": "tls",
         "server": "dns.google",
-        "server_port": 853,
         "domain_resolver": "dns_hosts",
         "detour": "🚀 Proxy"
       },
@@ -51,7 +48,6 @@
         "tag": "dns_adguard",
         "type": "quic",
         "server": "unfiltered.adguard-dns.com",
-        "server_port": 8853,
         "domain_resolver": "dns_hosts",
         "detour": "🚀 Proxy"
       },
