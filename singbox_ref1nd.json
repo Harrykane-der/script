@@ -125,9 +125,9 @@
     }
   ],
   "outbounds": [
-    { "type": "selector", "tag": "🚀 Proxy", "default": "🇭🇰 HKG", "interrupt_exist_connections": true, "outbounds": ["🇭🇰 HKG", "🇯🇵 JPN", "🇸🇬 SGP", "🇺🇸 USA", "🇩🇪 DEU", "🌏 OTN", "🎮 Game", "🇨🇳 Direct", "⛔ REJECT"] },
+    { "type": "selector", "tag": "🚀 Proxy", "default": "🇭🇰 HKG", "interrupt_exist_connections": true, "outbounds": ["🇭🇰 HKG", "🇯🇵 JPN", "🇸🇬 SGP", "🇺🇸 USA", "🇩🇪 DEU", "🌏 OTN", "🎮 Game", "🇨🇳 Direct", "⛔ Reject"] },
     { "type": "selector", "tag": "🎮 Games", "default": "🎮 Game", "interrupt_exist_connections": true, "outbounds": ["🎮 Game", "🚀 Proxy", "🇭🇰 HKG", "🇯🇵 JPN", "🇸🇬 SGP", "🇺🇸 USA", "🇩🇪 DEU", "🌏 OTN", "🇨🇳 Direct"] },
-    { "type": "selector", "tag": "📺 BiliBili", "default": "🇭🇰 HKG", "interrupt_exist_connections": true, "outbounds": ["🚀 Proxy", "🇭🇰 HKG", "🇯🇵 JPN", "🇸🇬 SGP", "🇺🇸 USA", "🇩🇪 DEU", "🌏 OTN", "🎮 Game", "🇨🇳 Direct"] },
+    { "type": "selector", "tag": "📺 Bilibili", "default": "🇭🇰 HKG", "interrupt_exist_connections": true, "outbounds": ["🚀 Proxy", "🇭🇰 HKG", "🇯🇵 JPN", "🇸🇬 SGP", "🇺🇸 USA", "🇩🇪 DEU", "🌏 OTN", "🎮 Game", "🇨🇳 Direct"] },
     { "type": "selector", "tag": "🤖 AI", "default": "🇯🇵 JPN", "interrupt_exist_connections": true, "outbounds": ["🚀 Proxy", "🇭🇰 HKG", "🇯🇵 JPN", "🇸🇬 SGP", "🇺🇸 USA", "🇩🇪 DEU", "🌏 OTN", "🎮 Game", "🇨🇳 Direct"] },
     { "type": "selector", "tag": "🌐 Google", "default": "🇭🇰 HKG", "interrupt_exist_connections": true, "outbounds": ["🚀 Proxy", "🇭🇰 HKG", "🇯🇵 JPN", "🇸🇬 SGP", "🇺🇸 USA", "🇩🇪 DEU", "🌏 OTN", "🎮 Game", "🇨🇳 Direct"] },
     { "type": "selector", "tag": "📽️ Media", "default": "🇭🇰 HKG", "interrupt_exist_connections": true, "outbounds": ["🚀 Proxy", "🇭🇰 HKG", "🇯🇵 JPN", "🇸🇬 SGP", "🇺🇸 USA", "🇩🇪 DEU", "🌏 OTN", "🎮 Game", "🇨🇳 Direct"] },
@@ -138,7 +138,7 @@
     { "type": "selector", "tag": "🔞 Pixiv", "default": "🇯🇵 JPN", "interrupt_exist_connections": true, "outbounds": ["🚀 Proxy", "🇭🇰 HKG", "🇯🇵 JPN", "🇸🇬 SGP", "🇺🇸 USA", "🇩🇪 DEU", "🌏 OTN", "🎮 Game", "🇨🇳 Direct"] },
     { "type": "selector", "tag": "📦 Github", "default": "🇭🇰 HKG", "interrupt_exist_connections": true, "outbounds": ["🚀 Proxy", "🇭🇰 HKG", "🇯🇵 JPN", "🇸🇬 SGP", "🇺🇸 USA", "🇩🇪 DEU", "🌏 OTN", "🎮 Game", "🇨🇳 Direct"] },
     { "type": "selector", "tag": "📥 FCM", "default": "🇨🇳 Direct", "interrupt_exist_connections": true, "outbounds": ["🚀 Proxy", "🇭🇰 HKG", "🇯🇵 JPN", "🇸🇬 SGP", "🇺🇸 USA", "🇩🇪 DEU", "🌏 OTN", "🎮 Game", "🇨🇳 Direct"] },
-    { "type": "urltest", "tag": "🎮 Game", "fallback": { "enabled": true }, "url": "https://g.cn/generate_204", "interval": "3m", "outbounds": ["🎮 Game_Pick", "🎮 Game_Node", "🎮 Game_Balance"] },
+    { "type": "urltest", "tag": "🎮 Game", "fallback": { "enabled": true }, "url": "https://g.cn/generate_204", "interval": "3m", "outbounds": ["🎮 Game_Node", "🎮 Game_Pick", "🎮 Game_Balance"] },
     { "type": "urltest", "tag": "🇭🇰 HKG", "fallback": { "enabled": true }, "url": "https://g.cn/generate_204", "interval": "3m", "outbounds": ["🇭🇰 HKG_Node", "🇭🇰 HKG_Pick", "🇭🇰 HKG_Balance"] },
     { "type": "urltest", "tag": "🇯🇵 JPN", "fallback": { "enabled": true }, "url": "https://g.cn/generate_204", "interval": "3m", "outbounds": ["🇯🇵 JPN_Node", "🇯🇵 JPN_Pick", "🇯🇵 JPN_Balance"] },
     { "type": "urltest", "tag": "🇸🇬 SGP", "fallback": { "enabled": true }, "url": "https://g.cn/generate_204", "interval": "3m", "outbounds": ["🇸🇬 SGP_Pick", "🇸🇬 SGP_Balance"] },
@@ -163,13 +163,13 @@
     { "type": "loadbalance", "tag": "🇺🇸 USA_Balance", "strategy": "sticky-sessions", "url": "https://g.cn/generate_204", "interval": "3m", "outbounds": [] },
     { "type": "loadbalance", "tag": "🇩🇪 DEU_Balance", "strategy": "sticky-sessions", "url": "https://g.cn/generate_204", "interval": "3m", "outbounds": [] },
     { "type": "loadbalance", "tag": "🌏 OTN_Balance", "strategy": "sticky-sessions", "url": "https://g.cn/generate_204", "interval": "3m", "outbounds": [] },
-    { "type": "selector", "tag": "⚓ Game_HKG_Front", "outbounds": ["🇨🇳 Direct"] },
-    { "type": "selector", "tag": "⚓ Game_JPN_Front", "outbounds": ["🇨🇳 Direct"] },
-    { "type": "selector", "tag": "⚓ HKG_Front", "outbounds": ["🇨🇳 Direct"] },
-    { "type": "selector", "tag": "⚓ JPN_Front", "outbounds": ["🇨🇳 Direct"] },
-    { "type": "selector", "tag": "⚓ DEU_Front", "outbounds": ["🇨🇳 Direct"] },
+    { "type": "selector", "tag": "⚓ Game_HKG_Front", "outbounds": ["🇨🇳 Direct", "⛔ Reject"] },
+    { "type": "selector", "tag": "⚓ Game_JPN_Front", "outbounds": ["🇨🇳 Direct", "⛔ Reject"] },
+    { "type": "selector", "tag": "⚓ HKG_Front", "outbounds": ["🇨🇳 Direct", "⛔ Reject"] },
+    { "type": "selector", "tag": "⚓ JPN_Front", "outbounds": ["🇨🇳 Direct", "⛔ Reject"] },
+    { "type": "selector", "tag": "⚓ DEU_Front", "outbounds": ["🇨🇳 Direct", "⛔ Reject"] },
     { "tag": "🇨🇳 Direct", "type": "direct", "domain_resolver": "dns_direct" },
-    { "tag": "⛔ REJECT", "type": "block" }
+    { "tag": "⛔ Reject", "type": "block" }
   ],
   "http_clients": [
     { "tag": "download_remote", "version": 2, "domain_resolver": "dns_direct" }
@@ -191,7 +191,7 @@
       { "type": "logical", "mode": "and", "rules": [ { "clash_mode": "Allow", "invert": true }, { "rule_set": "adblock_adguard" } ], "action": "reject" },
       { "rule_set": ["ai_domain"], "action": "route", "outbound": "🤖 AI" },
       { "rule_set": ["tiktok_domain"], "action": "route", "outbound": "♫ TikTok" },
-      { "rule_set": ["bilibili_domain"], "action": "route", "outbound": "📺 BiliBili" },
+      { "rule_set": ["bilibili_domain"], "action": "route", "outbound": "📺 Bilibili" },
       { "rule_set": ["github_domain"], "action": "route", "outbound": "📦 Github" },
       { "rule_set": ["pixiv_domain"], "action": "route", "outbound": "🔞 Pixiv" },
       { "rule_set": ["twitter_domain"], "action": "route", "outbound": "🐦 Twitter" },
