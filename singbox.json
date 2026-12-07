@@ -48,7 +48,7 @@
       },
       {
         "tag": "dns_adguard",
-        "type": "tls",
+        "type": "quic",
         "server": "unfiltered.adguard-dns.com",
         "domain_resolver": "dns_hosts",
         "detour": "🚀 Proxy"
