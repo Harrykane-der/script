@@ -29,13 +29,15 @@
       {
         "tag": "dns_local",
         "type": "udp",
-        "server": "211.138.180.2"
+        "server": "211.138.180.2",
+        "detour": "🇨🇳 Direct"
       },
       {
         "tag": "dns_alidns",
-        "type": "quic",
+        "type": "udp",
         "server": "dns.alidns.com",
-        "domain_resolver": "dns_hosts"
+        "domain_resolver": "dns_hosts",
+        "detour": "🇨🇳 Direct"
       },
       {
         "tag": "dns_google",
@@ -166,7 +168,7 @@
     { "type": "selector", "tag": "⚓ HKG_Front", "outbounds": ["🇨🇳 Direct"] },
     { "type": "selector", "tag": "⚓ JPN_Front", "outbounds": ["🇨🇳 Direct"] },
     { "type": "selector", "tag": "⚓ DEU_Front", "outbounds": ["🇨🇳 Direct"] },
-    { "tag": "🇨🇳 Direct", "type": "direct" },
+    { "tag": "🇨🇳 Direct", "type": "direct", "domain_resolver": "dns_direct" },
     { "tag": "⛔ REJECT", "type": "block" }
   ],
   "http_clients": [
