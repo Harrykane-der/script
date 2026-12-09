@@ -84,7 +84,7 @@
       { "type": "logical", "mode": "or", "rules": [ { "package_name": ["jp.konami.pesam", "com.mojang.minecraft"] }, { "rule_set": ["game_domain"] } ], "action": "route", "server": "dns_fakeip", "rewrite_ttl": 1 },
       { "rule_set": "cn_lite_domain", "invert": true, "protocol": "quic", "action": "reject", "rcode": "NOERROR" },
       { "rule_set": "cn_lite_domain", "invert": true, "network": "udp", "port": 443, "action": "reject", "rcode": "NOERROR" },
-      { "clash_mode": "Allow", "invert": true, "rule_set": "adblock_adguard", "action": "reject" },
+      { "type": "logical", "mode": "and", "rules": [ { "clash_mode": "Allow", "invert": true }, { "rule_set": "adblock_adguard" } ], "action": "reject" },
       { "rule_set": ["fakeip_filter_cn_domain", "google_fcm_domain"], "action": "route", "server": "dns_direct" },
       { "rule_set": ["fakeip_filter_!cn_domain"], "action": "route", "server": "dns_proxy" },
       { "query_type": ["A", "AAAA"], "action": "route", "server": "dns_fakeip", "rewrite_ttl": 1 }
@@ -185,7 +185,7 @@
       { "protocol": ["stun", "dtls"], "action": "reject" },
       { "rule_set": "cn_lite_domain", "invert": true, "protocol": "quic", "action": "reject" },
       { "rule_set": "cn_lite_domain", "invert": true, "network": "udp", "port": 443, "action": "reject" },
-      { "clash_mode": "Allow", "invert": true, "rule_set": "adblock_adguard", "action": "reject" },
+      { "type": "logical", "mode": "and", "rules": [ { "clash_mode": "Allow", "invert": true }, { "rule_set": "adblock_adguard" } ], "action": "reject" },
       { "rule_set": ["ai_domain"], "action": "route", "outbound": "🤖 AI" },
       { "rule_set": ["tiktok_domain"], "action": "route", "outbound": "♫ TikTok" },
       { "rule_set": ["bilibili_domain"], "action": "route", "outbound": "📺 Bilibili" },
