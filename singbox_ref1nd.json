@@ -586,7 +586,7 @@
       "outbounds": [
         "🎮 Game_Node",
         "🎮 Game_Pick",
-        "🎮 Game_Balance"
+        "🎮 Game_Auto"
       ],
       "interrupt_exist_connections": true
     },
@@ -602,7 +602,7 @@
       "outbounds": [
         "🇭🇰 HKG_Node",
         "🇭🇰 HKG_Pick",
-        "🇭🇰 HKG_Balance"
+        "🇭🇰 HKG_Auto"
       ],
       "interrupt_exist_connections": true
     },
@@ -618,7 +618,7 @@
       "outbounds": [
         "🇯🇵 JPN_Node",
         "🇯🇵 JPN_Pick",
-        "🇯🇵 JPN_Balance"
+        "🇯🇵 JPN_Auto"
       ],
       "interrupt_exist_connections": true
     },
@@ -633,7 +633,7 @@
       "interval": "1m",
       "outbounds": [
         "🇸🇬 SGP_Pick",
-        "🇸🇬 SGP_Balance"
+        "🇸🇬 SGP_Auto"
       ],
       "interrupt_exist_connections": true
     },
@@ -648,7 +648,7 @@
       "interval": "1m",
       "outbounds": [
         "🇺🇸 USA_Pick",
-        "🇺🇸 USA_Balance"
+        "🇺🇸 USA_Auto"
       ],
       "interrupt_exist_connections": true
     },
@@ -664,7 +664,7 @@
       "outbounds": [
         "🇩🇪 DEU_Node",
         "🇩🇪 DEU_Pick",
-        "🇩🇪 DEU_Balance"
+        "🇩🇪 DEU_Auto"
       ],
       "interrupt_exist_connections": true
     },
@@ -679,7 +679,7 @@
       "interval": "1m",
       "outbounds": [
         "🌏 OTN_Pick",
-        "🌏 OTN_Balance"
+        "🌏 OTN_Auto"
       ],
       "interrupt_exist_connections": true
     },
