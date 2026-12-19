@@ -1027,9 +1027,9 @@
         "outbound": "🇨🇳 Direct"
       },
       {
-        "inbound": "mixed-in",
         "action": "resolve",
-        "server": "dns_direct"
+        "server": "dns_direct",
+        "route_only": true
       },
       {
         "rule_set": [
