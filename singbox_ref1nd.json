@@ -813,71 +813,46 @@
       "interrupt_exist_connections": true
     },
     {
-      "type": "urltest",
+      "type": "selector",
       "tag": "⚓ Game_HKG_Front",
-      "fallback": {
-        "enabled": true,
-        "max_delay": "30ms"
-      },
-      "url": "https://g.cn/generate_204",
-      "interval": "1m",
       "outbounds": [
+        "🇨🇳 Direct",
         "⛔ Reject"
       ],
       "interrupt_exist_connections": true
     },
     {
-      "type": "urltest",
+      "type": "selector",
       "tag": "⚓ Game_JPN_Front",
-      "fallback": {
-        "enabled": true,
-        "max_delay": "30ms"
-      },
-      "url": "https://g.cn/generate_204",
-      "interval": "1m",
       "outbounds": [
+        "🇨🇳 Direct",
         "⛔ Reject"
       ],
       "interrupt_exist_connections": true
     },
     {
-      "type": "urltest",
+      "type": "selector",
       "tag": "⚓ HKG_Front",
-      "fallback": {
-        "enabled": true,
-        "max_delay": "50ms"
-      },
-      "url": "https://g.cn/generate_204",
-      "interval": "1m",
       "outbounds": [
+        "🇨🇳 Direct",
         "⛔ Reject"
       ],
       "interrupt_exist_connections": true
     },
     {
-      "type": "urltest",
+      "type": "selector",
       "tag": "⚓ JPN_Front",
-      "fallback": {
-        "enabled": true,
-        "max_delay": "50ms"
-      },
-      "url": "https://g.cn/generate_204",
-      "interval": "1m",
       "outbounds": [
+        "🇨🇳 Direct",
         "⛔ Reject"
       ],
       "interrupt_exist_connections": true
     },
     {
-      "type": "urltest",
+      "type": "selector",
       "tag": "⚓ DEU_Front",
-      "fallback": {
-        "enabled": true,
-        "max_delay": "100ms"
-      },
-      "url": "https://g.cn/generate_204",
-      "interval": "1m",
       "outbounds": [
+        "🇨🇳 Direct",
         "⛔ Reject"
       ],
       "interrupt_exist_connections": true
