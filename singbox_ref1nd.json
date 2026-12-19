@@ -228,62 +228,6 @@
         "server": "dns_proxy"
       },
       {
-        "action": "evaluate",
-        "server": "dns_alidns",
-        "tag": "dns_evaluate_alidns",
-        "client_subnet": "39.144.162.180"
-      },
-      {
-        "action": "evaluate",
-        "server": "dns_dnspob",
-        "tag": "dns_evaluate_dnspod",
-        "client_subnet": "39.144.162.180"
-      },
-      {
-        "action": "evaluate",
-        "server": "dns_adguard",
-        "tag": "dns_evaluate_adguard",
-        "client_subnet": "39.144.162.180"
-      },
-      {
-        "action": "evaluate",
-        "server": "dns_google",
-        "tag": "dns_evaluate_google",
-        "client_subnet": "39.144.162.180"
-      },
-      {
-        "rule_set": [
-          "cn_ip"
-        ],
-        "action": "respond",
-        "match_response": "dns_evaluate_alidns",
-        "race": true
-      },
-      {
-        "rule_set": [
-          "cn_ip"
-        ],
-        "action": "respond",
-        "match_response": "dns_evaluate_dnspod",
-        "race": true
-      },
-      {
-        "rule_set": [
-          "cn_ip"
-        ],
-        "action": "respond",
-        "match_response": "dns_evaluate_adguard",
-        "race": true
-      },
-      {
-        "rule_set": [
-          "cn_ip"
-        ],
-        "action": "respond",
-        "match_response": "dns_evaluate_google",
-        "race": true
-      },
-      {
         "query_type": [
           "A",
           "AAAA"
@@ -1074,9 +1018,9 @@
         "outbound": "🇨🇳 Direct"
       },
       {
-        "inbound": "mixed-in",
         "action": "resolve",
-        "server": "dns_direct"
+        "server": "dns_direct",
+        "route_only": true
       },
       {
         "rule_set": [
