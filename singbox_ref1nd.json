@@ -579,7 +579,7 @@
       "tag": "🎮 Game",
       "fallback": {
         "enabled": true,
-        "max_delay": "200ms"
+        "max_delay": "100ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -724,7 +724,7 @@
       "tag": "🇩🇪 DEU_Node",
       "fallback": {
         "enabled": true,
-        "max_delay": "100ms"
+        "max_delay": "500ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -841,7 +841,7 @@
       "tag": "⚓ Game_HKG_Front",
       "fallback": {
         "enabled": true,
-        "max_delay": "100ms"
+        "max_delay": "40ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -855,7 +855,7 @@
       "tag": "⚓ Game_JPN_Front",
       "fallback": {
         "enabled": true,
-        "max_delay": "100ms"
+        "max_delay": "40ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -869,7 +869,7 @@
       "tag": "⚓ HKG_Front",
       "fallback": {
         "enabled": true,
-        "max_delay": "100ms"
+        "max_delay": "50ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -883,7 +883,7 @@
       "tag": "⚓ JPN_Front",
       "fallback": {
         "enabled": true,
-        "max_delay": "100ms"
+        "max_delay": "50ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -897,7 +897,7 @@
       "tag": "⚓ DEU_Front",
       "fallback": {
         "enabled": true,
-        "max_delay": "250ms"
+        "max_delay": "100ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
