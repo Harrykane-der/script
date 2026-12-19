@@ -817,7 +817,7 @@
       "tag": "⚓ Game_HKG_Front",
       "fallback": {
         "enabled": true,
-        "max_delay": "40ms"
+        "max_delay": "30ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
