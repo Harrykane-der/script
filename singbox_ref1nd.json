@@ -688,7 +688,7 @@
       "tag": "🎮 Game_Node",
       "fallback": {
         "enabled": true,
-        "max_delay": "100ms"
+        "max_delay": "30ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -700,7 +700,7 @@
       "tag": "🇭🇰 HKG_Node",
       "fallback": {
         "enabled": true,
-        "max_delay": "100ms"
+        "max_delay": "50ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -712,7 +712,7 @@
       "tag": "🇯🇵 JPN_Node",
       "fallback": {
         "enabled": true,
-        "max_delay": "100ms"
+        "max_delay": "50ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -724,7 +724,7 @@
       "tag": "🇩🇪 DEU_Node",
       "fallback": {
         "enabled": true,
-        "max_delay": "500ms"
+        "max_delay": "100ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -855,7 +855,7 @@
       "tag": "⚓ Game_JPN_Front",
       "fallback": {
         "enabled": true,
-        "max_delay": "40ms"
+        "max_delay": "30ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
