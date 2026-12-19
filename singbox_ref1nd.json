@@ -813,7 +813,7 @@
       "interrupt_exist_connections": true
     },
     {
-      "type": "selector",
+      "type": "urltest",
       "tag": "⚓ Game_HKG_Front",
       "fallback": {
         "enabled": true,
@@ -822,13 +822,12 @@
       "url": "https://g.cn/generate_204",
       "interval": "1m",
       "outbounds": [
-        "🇨🇳 Direct",
         "⛔ Reject"
       ],
       "interrupt_exist_connections": true
     },
     {
-      "type": "selector",
+      "type": "urltest",
       "tag": "⚓ Game_JPN_Front",
       "fallback": {
         "enabled": true,
@@ -837,7 +836,6 @@
       "url": "https://g.cn/generate_204",
       "interval": "1m",
       "outbounds": [
-        "🇨🇳 Direct",
         "⛔ Reject"
       ],
       "interrupt_exist_connections": true
@@ -852,7 +850,6 @@
       "url": "https://g.cn/generate_204",
       "interval": "1m",
       "outbounds": [
-        "🇨🇳 Direct",
         "⛔ Reject"
       ],
       "interrupt_exist_connections": true
@@ -867,7 +864,6 @@
       "url": "https://g.cn/generate_204",
       "interval": "1m",
       "outbounds": [
-        "🇨🇳 Direct",
         "⛔ Reject"
       ],
       "interrupt_exist_connections": true
@@ -882,7 +878,6 @@
       "url": "https://g.cn/generate_204",
       "interval": "1m",
       "outbounds": [
-        "🇨🇳 Direct",
         "⛔ Reject"
       ],
       "interrupt_exist_connections": true
