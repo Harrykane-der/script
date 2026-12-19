@@ -684,50 +684,26 @@
       "interrupt_exist_connections": true
     },
     {
-      "type": "urltest",
+      "type": "selector",
       "tag": "🎮 Game_Node",
-      "fallback": {
-        "enabled": true,
-        "max_delay": "30ms"
-      },
-      "url": "https://g.cn/generate_204",
-      "interval": "1m",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
     {
-      "type": "urltest",
+      "type": "selector",
       "tag": "🇭🇰 HKG_Node",
-      "fallback": {
-        "enabled": true,
-        "max_delay": "50ms"
-      },
-      "url": "https://g.cn/generate_204",
-      "interval": "1m",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
     {
-      "type": "urltest",
+      "type": "selector",
       "tag": "🇯🇵 JPN_Node",
-      "fallback": {
-        "enabled": true,
-        "max_delay": "50ms"
-      },
-      "url": "https://g.cn/generate_204",
-      "interval": "1m",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
     {
-      "type": "urltest",
+      "type": "selector",
       "tag": "🇩🇪 DEU_Node",
-      "fallback": {
-        "enabled": true,
-        "max_delay": "100ms"
-      },
-      "url": "https://g.cn/generate_204",
-      "interval": "1m",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
