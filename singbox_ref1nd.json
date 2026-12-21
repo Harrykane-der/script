@@ -300,14 +300,14 @@
     {
       "type": "selector",
       "tag": "🚀 Proxy",
-      "default": "🇭🇰 HKG",
+      "default": "🇭🇰 HK",
       "outbounds": [
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🎮 Game",
         "🇨🇳 Direct",
         "⛔ Reject"
@@ -321,12 +321,12 @@
       "outbounds": [
         "🎮 Game",
         "🚀 Proxy",
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🇨🇳 Direct"
       ],
       "interrupt_exist_connections": true
@@ -334,15 +334,15 @@
     {
       "type": "selector",
       "tag": "📺 Bilibili",
-      "default": "🇭🇰 HKG",
+      "default": "🇭🇰 HK",
       "outbounds": [
         "🚀 Proxy",
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🎮 Game",
         "🇨🇳 Direct"
       ],
@@ -351,15 +351,15 @@
     {
       "type": "selector",
       "tag": "🤖 AI",
-      "default": "🇯🇵 JPN",
+      "default": "🇯🇵 JP",
       "outbounds": [
         "🚀 Proxy",
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🎮 Game",
         "🇨🇳 Direct"
       ],
@@ -368,15 +368,15 @@
     {
       "type": "selector",
       "tag": "🌐 Google",
-      "default": "🇭🇰 HKG",
+      "default": "🇭🇰 HK",
       "outbounds": [
         "🚀 Proxy",
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🎮 Game",
         "🇨🇳 Direct"
       ],
@@ -385,15 +385,15 @@
     {
       "type": "selector",
       "tag": "📽️ Media",
-      "default": "🇯🇵 JPN",
+      "default": "🇯🇵 JP",
       "outbounds": [
         "🚀 Proxy",
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🎮 Game",
         "🇨🇳 Direct"
       ],
@@ -402,15 +402,15 @@
     {
       "type": "selector",
       "tag": "🎬 Emby",
-      "default": "🇭🇰 HKG",
+      "default": "🇭🇰 HK",
       "outbounds": [
         "🚀 Proxy",
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🎮 Game",
         "🇨🇳 Direct"
       ],
@@ -419,15 +419,15 @@
     {
       "type": "selector",
       "tag": "🐦 Twitter",
-      "default": "🇩🇪 DEU",
+      "default": "🇩🇪 DE",
       "outbounds": [
         "🚀 Proxy",
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🎮 Game",
         "🇨🇳 Direct"
       ],
@@ -436,15 +436,15 @@
     {
       "type": "selector",
       "tag": "✈️ Telegram",
-      "default": "🇸🇬 SGP",
+      "default": "🇸🇬 SG",
       "outbounds": [
         "🚀 Proxy",
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🎮 Game",
         "🇨🇳 Direct"
       ],
@@ -453,15 +453,15 @@
     {
       "type": "selector",
       "tag": "♫ TikTok",
-      "default": "🇩🇪 DEU",
+      "default": "🇩🇪 DE",
       "outbounds": [
         "🚀 Proxy",
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🎮 Game",
         "🇨🇳 Direct"
       ],
@@ -470,15 +470,15 @@
     {
       "type": "selector",
       "tag": "🔞 Pixiv",
-      "default": "🇯🇵 JPN",
+      "default": "🇯🇵 JP",
       "outbounds": [
         "🚀 Proxy",
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🎮 Game",
         "🇨🇳 Direct"
       ],
@@ -487,15 +487,15 @@
     {
       "type": "selector",
       "tag": "📦 Github",
-      "default": "🇭🇰 HKG",
+      "default": "🇭🇰 HK",
       "outbounds": [
         "🚀 Proxy",
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🎮 Game",
         "🇨🇳 Direct"
       ],
@@ -507,12 +507,12 @@
       "default": "🇨🇳 Direct",
       "outbounds": [
         "🚀 Proxy",
-        "🇭🇰 HKG",
-        "🇯🇵 JPN",
-        "🇸🇬 SGP",
-        "🇺🇸 USA",
-        "🇩🇪 DEU",
-        "🌏 OTN",
+        "🇭🇰 HK",
+        "🇯🇵 JP",
+        "🇸🇬 SG",
+        "🇺🇸 US",
+        "🇩🇪 DE",
+        "🌏 OT",
         "🎮 Game",
         "🇨🇳 Direct"
       ],
@@ -536,7 +536,7 @@
     },
     {
       "type": "urltest",
-      "tag": "🇭🇰 HKG",
+      "tag": "🇭🇰 HK",
       "fallback": {
         "enabled": true,
         "max_delay": "200ms"
@@ -544,15 +544,15 @@
       "url": "https://g.cn/generate_204",
       "interval": "1m",
       "outbounds": [
-        "🇭🇰 HKG_Node",
-        "🇭🇰 HKG_Pick",
-        "🇭🇰 HKG_Auto"
+        "🇭🇰 HK_Node",
+        "🇭🇰 HK_Pick",
+        "🇭🇰 HK_Auto"
       ],
       "interrupt_exist_connections": true
     },
     {
       "type": "urltest",
-      "tag": "🇯🇵 JPN",
+      "tag": "🇯🇵 JP",
       "fallback": {
         "enabled": true,
         "max_delay": "200ms"
@@ -560,15 +560,15 @@
       "url": "https://g.cn/generate_204",
       "interval": "1m",
       "outbounds": [
-        "🇯🇵 JPN_Node",
-        "🇯🇵 JPN_Pick",
-        "🇯🇵 JPN_Auto"
+        "🇯🇵 JP_Node",
+        "🇯🇵 JP_Pick",
+        "🇯🇵 JP_Auto"
       ],
       "interrupt_exist_connections": true
     },
     {
       "type": "urltest",
-      "tag": "🇸🇬 SGP",
+      "tag": "🇸🇬 SG",
       "fallback": {
         "enabled": true,
         "max_delay": "200ms"
@@ -576,14 +576,14 @@
       "url": "https://g.cn/generate_204",
       "interval": "1m",
       "outbounds": [
-        "🇸🇬 SGP_Pick",
-        "🇸🇬 SGP_Auto"
+        "🇸🇬 SG_Pick",
+        "🇸🇬 SG_Auto"
       ],
       "interrupt_exist_connections": true
     },
     {
       "type": "urltest",
-      "tag": "🇺🇸 USA",
+      "tag": "🇺🇸 US",
       "fallback": {
         "enabled": true,
         "max_delay": "500ms"
@@ -591,14 +591,14 @@
       "url": "https://g.cn/generate_204",
       "interval": "1m",
       "outbounds": [
-        "🇺🇸 USA_Pick",
-        "🇺🇸 USA_Auto"
+        "🇺🇸 US_Pick",
+        "🇺🇸 US_Auto"
       ],
       "interrupt_exist_connections": true
     },
     {
       "type": "urltest",
-      "tag": "🇩🇪 DEU",
+      "tag": "🇩🇪 DE",
       "fallback": {
         "enabled": true,
         "max_delay": "500ms"
@@ -606,15 +606,15 @@
       "url": "https://g.cn/generate_204",
       "interval": "1m",
       "outbounds": [
-        "🇩🇪 DEU_Node",
-        "🇩🇪 DEU_Pick",
-        "🇩🇪 DEU_Auto"
+        "🇩🇪 DE_Node",
+        "🇩🇪 DE_Pick",
+        "🇩🇪 DE_Auto"
       ],
       "interrupt_exist_connections": true
     },
     {
       "type": "urltest",
-      "tag": "🌏 OTN",
+      "tag": "🌏 OT",
       "fallback": {
         "enabled": true,
         "max_delay": "500ms"
@@ -622,8 +622,8 @@
       "url": "https://g.cn/generate_204",
       "interval": "1m",
       "outbounds": [
-        "🌏 OTN_Pick",
-        "🌏 OTN_Auto"
+        "🌏 OT_Pick",
+        "🌏 OT_Auto"
       ],
       "interrupt_exist_connections": true
     },
@@ -635,19 +635,19 @@
     },
     {
       "type": "selector",
-      "tag": "🇭🇰 HKG_Node",
+      "tag": "🇭🇰 HK_Node",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
     {
       "type": "selector",
-      "tag": "🇯🇵 JPN_Node",
+      "tag": "🇯🇵 JP_Node",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
     {
       "type": "selector",
-      "tag": "🇩🇪 DEU_Node",
+      "tag": "🇩🇪 DE_Node",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
@@ -659,37 +659,37 @@
     },
     {
       "type": "selector",
-      "tag": "🇭🇰 HKG_Pick",
+      "tag": "🇭🇰 HK_Pick",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
     {
       "type": "selector",
-      "tag": "🇯🇵 JPN_Pick",
+      "tag": "🇯🇵 JP_Pick",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
     {
       "type": "selector",
-      "tag": "🇸🇬 SGP_Pick",
+      "tag": "🇸🇬 SG_Pick",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
     {
       "type": "selector",
-      "tag": "🇺🇸 USA_Pick",
+      "tag": "🇺🇸 US_Pick",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
     {
       "type": "selector",
-      "tag": "🇩🇪 DEU_Pick",
+      "tag": "🇩🇪 DE_Pick",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
     {
       "type": "selector",
-      "tag": "🌏 OTN_Pick",
+      "tag": "🌏 OT_Pick",
       "outbounds": [],
       "interrupt_exist_connections": true
     },
@@ -704,7 +704,7 @@
     },
     {
       "type": "urltest",
-      "tag": "🇭🇰 HKG_Auto",
+      "tag": "🇭🇰 HK_Auto",
       "url": "https://g.cn/generate_204",
       "interval": "3m",
       "idle_timeout": "1h",
@@ -713,7 +713,7 @@
     },
     {
       "type": "urltest",
-      "tag": "🇯🇵 JPN_Auto",
+      "tag": "🇯🇵 JP_Auto",
       "url": "https://g.cn/generate_204",
       "interval": "3m",
       "idle_timeout": "1h",
@@ -722,7 +722,7 @@
     },
     {
       "type": "urltest",
-      "tag": "🇸🇬 SGP_Auto",
+      "tag": "🇸🇬 SG_Auto",
       "url": "https://g.cn/generate_204",
       "interval": "3m",
       "idle_timeout": "1h",
@@ -731,7 +731,7 @@
     },
     {
       "type": "urltest",
-      "tag": "🇺🇸 USA_Auto",
+      "tag": "🇺🇸 US_Auto",
       "url": "https://g.cn/generate_204",
       "interval": "3m",
       "idle_timeout": "1h",
@@ -740,7 +740,7 @@
     },
     {
       "type": "urltest",
-      "tag": "🇩🇪 DEU_Auto",
+      "tag": "🇩🇪 DE_Auto",
       "url": "https://g.cn/generate_204",
       "interval": "3m",
       "idle_timeout": "1h",
@@ -749,7 +749,7 @@
     },
     {
       "type": "urltest",
-      "tag": "🌏 OTN_Auto",
+      "tag": "🌏 OT_Auto",
       "url": "https://g.cn/generate_204",
       "interval": "3m",
       "idle_timeout": "1h",
@@ -758,7 +758,7 @@
     },
     {
       "type": "selector",
-      "tag": "⚓ Game_HKG_Front",
+      "tag": "⚓ Game_HK_Front",
       "outbounds": [
         "🇨🇳 Direct",
         "⛔ Reject"
@@ -767,7 +767,7 @@
     },
     {
       "type": "selector",
-      "tag": "⚓ Game_JPN_Front",
+      "tag": "⚓ Game_JP_Front",
       "outbounds": [
         "🇨🇳 Direct",
         "⛔ Reject"
@@ -776,7 +776,7 @@
     },
     {
       "type": "selector",
-      "tag": "⚓ HKG_Front",
+      "tag": "⚓ HK_Front",
       "outbounds": [
         "🇨🇳 Direct",
         "⛔ Reject"
@@ -785,7 +785,7 @@
     },
     {
       "type": "selector",
-      "tag": "⚓ JPN_Front",
+      "tag": "⚓ JP_Front",
       "outbounds": [
         "🇨🇳 Direct",
         "⛔ Reject"
@@ -794,7 +794,7 @@
     },
     {
       "type": "selector",
-      "tag": "⚓ DEU_Front",
+      "tag": "⚓ DE_Front",
       "outbounds": [
         "🇨🇳 Direct",
         "⛔ Reject"
