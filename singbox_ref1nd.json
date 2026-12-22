@@ -1021,7 +1021,7 @@
         "action": "resolve",
         "server": "dns_direct",
         "client_subnet": "39.144.162.180",
-        "route_only": true
+        "match_only": true
       },
       {
         "rule_set": [
