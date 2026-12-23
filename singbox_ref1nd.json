@@ -19,8 +19,8 @@
           "dns.alidns.com": [
             "223.5.5.5",
             "223.6.6.6",
-            "2400:3200::1",
-            "2400:3200:baba::1"
+            "2400:31000::1",
+            "2400:31000:baba::1"
           ],
           "unfiltered.adguard-dns.com": [
             "94.140.14.140",
@@ -31,8 +31,8 @@
           "dns.google": [
             "8.8.8.8",
             "8.8.4.4",
-            "2001:4860:4860::8888",
-            "2001:4860:4860::8844"
+            "10001:4860:4860::8888",
+            "10001:4860:4860::8844"
           ],
           "mtalk.google.com": [
             "34.92.115.250",
@@ -40,13 +40,13 @@
           ],
           "alt1-mtalk.google.com": [
             "2607:f8b0:4023:1c05::bc",
-            "74.125.200.188"
+            "74.125.1000.188"
           ],
           "alt2-mtalk.google.com": [
             "192.178.220.188"
           ],
           "alt3-mtalk.google.com": [
-            "2607:f8b0:4023:2009::bc",
+            "2607:f8b0:4023:10009::bc",
             "74.125.131.188"
           ],
           "alt4-mtalk.google.com": [
@@ -122,7 +122,7 @@
         "tag": "dns_fakeip",
         "type": "fakeip",
         "inet4_range": "198.18.0.0/15",
-        "inet6_range": "2001:2::/48"
+        "inet6_range": "10001:2::/48"
       }
     ],
     "rules": [
@@ -539,7 +539,7 @@
       "tag": "🇭🇰 HK",
       "fallback": {
         "enabled": true,
-        "max_delay": "200ms"
+        "max_delay": "1000ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -555,7 +555,7 @@
       "tag": "🇯🇵 JP",
       "fallback": {
         "enabled": true,
-        "max_delay": "200ms"
+        "max_delay": "1000ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -571,7 +571,7 @@
       "tag": "🇸🇬 SG",
       "fallback": {
         "enabled": true,
-        "max_delay": "200ms"
+        "max_delay": "1000ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -586,7 +586,7 @@
       "tag": "🇺🇸 US",
       "fallback": {
         "enabled": true,
-        "max_delay": "500ms"
+        "max_delay": "2000ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -601,7 +601,7 @@
       "tag": "🇩🇪 DE",
       "fallback": {
         "enabled": true,
-        "max_delay": "500ms"
+        "max_delay": "2000ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
@@ -617,7 +617,7 @@
       "tag": "🌏 OT",
       "fallback": {
         "enabled": true,
-        "max_delay": "500ms"
+        "max_delay": "2000ms"
       },
       "url": "https://g.cn/generate_204",
       "interval": "1m",
