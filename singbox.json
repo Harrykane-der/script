@@ -523,7 +523,7 @@
       "tag": "🇭🇰 HK",
       "url": "https://g.cn/generate_204",
       "interval": "1m",
-      "tolerance": 1000,
+      "tolerance": 2000,
       "idle_timeout": "1h",
       "outbounds": [
         "🇭🇰 HK_Node",
@@ -537,7 +537,7 @@
       "tag": "🇯🇵 JP",
       "url": "https://g.cn/generate_204",
       "interval": "1m",
-      "tolerance": 1000,
+      "tolerance": 2000,
       "idle_timeout": "1h",
       "outbounds": [
         "🇯🇵 JP_Node",
@@ -551,7 +551,7 @@
       "tag": "🇸🇬 SG",
       "url": "https://g.cn/generate_204",
       "interval": "1m",
-      "tolerance": 1000,
+      "tolerance": 2000,
       "idle_timeout": "1h",
       "outbounds": [
         "🇸🇬 SG_Pick",
@@ -564,7 +564,7 @@
       "tag": "🇺🇸 US",
       "url": "https://g.cn/generate_204",
       "interval": "1m",
-      "tolerance": 1000,
+      "tolerance": 2000,
       "idle_timeout": "1h",
       "outbounds": [
         "🇺🇸 US_Pick",
@@ -577,7 +577,7 @@
       "tag": "🇩🇪 DE",
       "url": "https://g.cn/generate_204",
       "interval": "1m",
-      "tolerance": 1000,
+      "tolerance": 2000,
       "idle_timeout": "1h",
       "outbounds": [
         "🇩🇪 DE_Node",
