@@ -508,7 +508,7 @@
       "type": "urltest",
       "tag": "🎮 Game",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "1m",
+      "interval": "3m",
       "tolerance": 50000,
       "idle_timeout": "1h",
       "outbounds": [
@@ -522,7 +522,7 @@
       "type": "urltest",
       "tag": "🇭🇰 HK",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "1m",
+      "interval": "3m",
       "tolerance": 50000,
       "idle_timeout": "1h",
       "outbounds": [
@@ -536,7 +536,7 @@
       "type": "urltest",
       "tag": "🇯🇵 JP",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "1m",
+      "interval": "3m",
       "tolerance": 50000,
       "idle_timeout": "1h",
       "outbounds": [
@@ -550,7 +550,7 @@
       "type": "urltest",
       "tag": "🇸🇬 SG",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "1m",
+      "interval": "3m",
       "tolerance": 50000,
       "idle_timeout": "1h",
       "outbounds": [
@@ -563,7 +563,7 @@
       "type": "urltest",
       "tag": "🇺🇸 US",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "1m",
+      "interval": "3m",
       "tolerance": 50000,
       "idle_timeout": "1h",
       "outbounds": [
@@ -576,7 +576,7 @@
       "type": "urltest",
       "tag": "🇩🇪 DE",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "1m",
+      "interval": "3m",
       "tolerance": 50000,
       "idle_timeout": "1h",
       "outbounds": [
@@ -590,7 +590,7 @@
       "type": "urltest",
       "tag": "🌏 OT",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "1m",
+      "interval": "3m",
       "tolerance": 50000,
       "idle_timeout": "1h",
       "outbounds": [
@@ -669,7 +669,7 @@
       "type": "urltest",
       "tag": "🎮 Game_Auto",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "3m",
+      "interval": "6m",
       "idle_timeout": "1h",
       "outbounds": [],
       "interrupt_exist_connections": true
@@ -678,7 +678,7 @@
       "type": "urltest",
       "tag": "🇭🇰 HK_Auto",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "3m",
+      "interval": "6m",
       "idle_timeout": "1h",
       "outbounds": [],
       "interrupt_exist_connections": true
@@ -687,7 +687,7 @@
       "type": "urltest",
       "tag": "🇯🇵 JP_Auto",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "3m",
+      "interval": "6m",
       "idle_timeout": "1h",
       "outbounds": [],
       "interrupt_exist_connections": true
@@ -696,7 +696,7 @@
       "type": "urltest",
       "tag": "🇸🇬 SG_Auto",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "3m",
+      "interval": "6m",
       "idle_timeout": "1h",
       "outbounds": [],
       "interrupt_exist_connections": true
@@ -705,7 +705,7 @@
       "type": "urltest",
       "tag": "🇺🇸 US_Auto",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "3m",
+      "interval": "6m",
       "idle_timeout": "1h",
       "outbounds": [],
       "interrupt_exist_connections": true
@@ -714,7 +714,7 @@
       "type": "urltest",
       "tag": "🇩🇪 DE_Auto",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "3m",
+      "interval": "6m",
       "idle_timeout": "1h",
       "outbounds": [],
       "interrupt_exist_connections": true
@@ -723,7 +723,7 @@
       "type": "urltest",
       "tag": "🌏 OT_Auto",
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "3m",
+      "interval": "6m",
       "idle_timeout": "1h",
       "outbounds": [],
       "interrupt_exist_connections": true
