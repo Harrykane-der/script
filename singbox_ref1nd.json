@@ -10,17 +10,17 @@
         "tag": "dns_hosts",
         "type": "hosts",
         "predefined": {
-          "doh.pub": [
-            "119.29.29.29",
-            "119.28.28.28",
-            "2402:4e00::",
-            "2402:4e00:1::"
-          ],
           "dns.alidns.com": [
             "223.5.5.5",
             "223.6.6.6",
             "2400:3200::1",
             "2400:3200:baba::1"
+          ],
+          "doh.pub": [
+            "119.29.29.29",
+            "119.28.28.28",
+            "2402:4e00::",
+            "2402:4e00:1::"
           ],
           "unfiltered.adguard-dns.com": [
             "94.140.14.140",
@@ -239,7 +239,7 @@
       {
         "action": "evaluate",
         "server": "dns_dnspod",
-        "tag": "dns_evaluate_proxy",
+        "tag": "dns_evaluate_dnspod",
         "client_subnet": "39.144.162.180"
       },
       {
