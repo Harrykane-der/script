@@ -75,7 +75,7 @@
         "detour": "🇨🇳 Direct"
       },
       {
-        "tag": "dns_dnspob",
+        "tag": "dns_dnspod",
         "type": "udp",
         "server": "doh.pub",
         "domain_resolver": "dns_hosts",
@@ -226,7 +226,7 @@
       },
       {
         "action": "evaluate",
-        "server": "dns_dnspob",
+        "server": "dns_dnspod",
         "tag": "dns_evaluate_proxy",
         "client_subnet": "39.144.162.180"
       },
