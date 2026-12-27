@@ -248,14 +248,14 @@ url-test: &urltest {type: url-test, url: 'https://g.cn/generate_204', interval: 
 proxy-groups:
   - name: Proxy
     type: select
-    default-selected: HKG
+    default-selected: HK
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/Proxy.svg
@@ -264,110 +264,110 @@ proxy-groups:
     type: select
     default-selected: Game
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/Game.svg
 
   - name: Telegram
     type: select
-    default-selected: SGP
+    default-selected: SG
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/Telegram.svg
 
   - name: Google
     type: select
-    default-selected: HKG
+    default-selected: HK
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/AIsouler/MyClash/raw/refs/heads/main/Icons/svg/Google.svg
 
   - name: BiliBili
     type: select
-    default-selected: HKG
+    default-selected: HK
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/Bilibili.svg
 
   - name: AI
     type: select
-    default-selected: JPN
+    default-selected: JP
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/ChatGPT.svg
 
   - name: Pixiv
     type: select
-    default-selected: JPN
+    default-selected: JP
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/Pixiv.svg
 
   - name: TikTok
     type: select
-    default-selected: DEU
+    default-selected: DE
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/AIsouler/MyClash/raw/refs/heads/main/Icons/svg/TikTok.svg
 
   - name: Twitter
     type: select
-    default-selected: DEU
+    default-selected: DE
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/Twitter.svg
@@ -376,54 +376,54 @@ proxy-groups:
     type: select
     default-selected: Direct
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/FCM.svg
 
   - name: Github
     type: select
-    default-selected: HKG
+    default-selected: HK
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/GitHub.svg
 
   - name: Emby
     type: select
-    default-selected: HKG
+    default-selected: HK
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/Emby.svg
 
   - name: Media
     type: select
-    default-selected: HKG
+    default-selected: HK
     proxies: 
-      - HKG
-      - JPN
-      - SGP
-      - USA
-      - DEU
-      - OTN
+      - HK
+      - JP
+      - SG
+      - US
+      - DE
+      - OT
       - Game
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/Media.svg
@@ -446,49 +446,49 @@ proxy-groups:
       - Game_Auto
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/Game.svg
 
-  - name: HKG
+  - name: HK
     <<: *fallback
     proxies: 
-      - HKG_Node
-      - HKG_Pick
-      - HKG_Auto
+      - HK_Node
+      - HK_Pick
+      - HK_Auto
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Hong_Kong.svg
 
-  - name: JPN
+  - name: JP
     <<: *fallback
     proxies: 
-      - JPN_Node
-      - JPN_Pick
-      - JPN_Auto
+      - JP_Node
+      - JP_Pick
+      - JP_Auto
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Japan.svg
 
-  - name: SGP
+  - name: SG
     <<: *fallback
     proxies: 
-      - SGP_Pick
-      - SGP_Auto
+      - SG_Pick
+      - SG_Auto
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Singapore.svg
 
-  - name: USA
+  - name: US
     <<: *fallback
     proxies: 
-      - USA_Pick
-      - USA_Auto
+      - US_Pick
+      - US_Auto
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/United_States.svg
 
-  - name: DEU
+  - name: DE
     <<: *fallback
     proxies: 
-      - DEU_Node
-      - DEU_Pick
-      - DEU_Auto
+      - DE_Node
+      - DE_Pick
+      - DE_Auto
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Germany.svg
 
-  - name: OTN
+  - name: OT
     <<: *fallback
     proxies: 
-      - OTN_Pick
-      - OTN_Auto
+      - OT_Pick
+      - OT_Auto
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/United_Nations.svg
 
 
@@ -498,17 +498,17 @@ proxy-groups:
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/Game.svg
 
-  - name: HKG_Node
+  - name: HK_Node
     <<: *select
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Hong_Kong.svg
 
-  - name: JPN_Node
+  - name: JP_Node
     <<: *select
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Japan.svg
 
-  - name: DEU_Node
+  - name: DE_Node
     <<: *select
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Germany.svg
@@ -519,32 +519,32 @@ proxy-groups:
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/Game.svg
 
-  - name: HKG_Pick
+  - name: HK_Pick
     <<: *select
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Hong_Kong.svg
 
-  - name: JPN_Pick
+  - name: JP_Pick
     <<: *select
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Japan.svg
 
-  - name: SGP_Pick
+  - name: SG_Pick
     <<: *select
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Singapore.svg
 
-  - name: USA_Pick
+  - name: US_Pick
     <<: *select
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/United_States.svg
 
-  - name: DEU_Pick
+  - name: DE_Pick
     <<: *select
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Germany.svg
 
-  - name: OTN_Pick
+  - name: OT_Pick
     <<: *select
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/United_Nations.svg
@@ -557,37 +557,37 @@ proxy-groups:
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/Game.svg
 
-  - name: HKG_Auto
+  - name: HK_Auto
     <<: *urltest
     hidden: true
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Hong_Kong.svg
 
-  - name: JPN_Auto
+  - name: JP_Auto
     <<: *urltest
     hidden: true
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Japan.svg
 
-  - name: SGP_Auto
+  - name: SG_Auto
     <<: *urltest
     hidden: true
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Singapore.svg
 
-  - name: USA_Auto
+  - name: US_Auto
     <<: *urltest
     hidden: true
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/United_States.svg
 
-  - name: DEU_Auto
+  - name: DE_Auto
     <<: *urltest
     hidden: true
     proxies:
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/flag/Germany.svg
 
-  - name: OTN_Auto
+  - name: OT_Auto
     <<: *urltest
     hidden: true
     proxies:
@@ -595,31 +595,31 @@ proxy-groups:
 
 
   # ==================== 前置策略组 ====================
-  - name: Game_HKG_Front
+  - name: Game_HK_Front
     <<: *select
     proxies:
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/WebRTC.svg
 
-  - name: Game_JPN_Front
+  - name: Game_JP_Front
     <<: *select
     proxies:
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/WebRTC.svg
 
-  - name: HKG_Front
+  - name: HK_Front
     <<: *select
     proxies:
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/WebRTC.svg
 
-  - name: JPN_Front
+  - name: JP_Front
     <<: *select
     proxies:
       - Direct
     icon: https://v6.gh-proxy.org/https://github.com/aaANDkk/Qure_Style_SVG/raw/refs/heads/main/icon/svg/common/WebRTC.svg
 
-  - name: DEU_Front
+  - name: DE_Front
     <<: *select
     proxies:
       - Direct
