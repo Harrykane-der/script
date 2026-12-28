@@ -108,18 +108,29 @@
         "detour": "🚀 Proxy"
       },
       {
-        "tag": "dns_direct",
+        "tag": "dns_opendns",
         "type": "udp",
-        "server": "dns.alidns.com",
-        "domain_resolver": "dns_hosts",
+        "server": "208.67.220.220",
+        "server_port": 443,
         "detour": "🇨🇳 Direct"
       },
       {
+        "tag": "dns_direct",
+        "type": "group",
+        "servers": [
+          "dns_alidns",
+          "dns_dnspod",
+          "dns_local"
+        ]
+      },
+      {
         "tag": "dns_proxy",
-        "type": "tls",
-        "server": "dns.google",
-        "domain_resolver": "dns_hosts",
-        "detour": "🚀 Proxy"
+        "type": "group",
+        "servers": [
+          "dns_google",
+          "dns_adguard",
+          "dns_opendns"
+        ]
       },
       {
         "tag": "dns_fakeip",
@@ -131,10 +142,10 @@
     "rules": [
       {
         "query_type": [
-          "A",
-          "AAAA"
+          "HTTPS",
+          "PTR",
+          "SVCB"
         ],
-        "invert": true,
         "action": "reject"
       },
       {
@@ -169,8 +180,7 @@
           }
         ],
         "action": "route",
-        "server": "dns_fakeip",
-        "rewrite_ttl": 1
+        "server": "dns_proxy"
       },
       {
         "type": "logical",
