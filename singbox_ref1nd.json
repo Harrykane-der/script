@@ -912,7 +912,7 @@
       },
       {
         "network": "icmp",
-        "outbound": "direct"
+        "outbound": "🇨🇳 Direct"
       },
       {
         "rule_set": [
