@@ -135,7 +135,7 @@
       {
         "tag": "dns_fakeip",
         "type": "fakeip",
-        "inet4_range": "198.18.0.0/15",
+        "inet4_range": "28.0.0.0/8",
         "inet6_range": "2001:2::/48"
       }
     ],
@@ -180,7 +180,8 @@
           }
         ],
         "action": "route",
-        "server": "dns_proxy"
+        "server": "dns_fakeip",
+        "rewrite_ttl": 1
       },
       {
         "type": "logical",
@@ -903,8 +904,15 @@
         "action": "hijack-dns"
       },
       {
+        "network": [
+          "icmp",
+          "udp"
+        ],
+        "action": "resolve"
+      },
+      {
         "network": "icmp",
-        "action": "reject"
+        "outbound": "direct"
       },
       {
         "rule_set": [
