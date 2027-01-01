@@ -313,7 +313,6 @@
       "enabled": true,
       "timeout": "1d"
     },
-    "strategy": "prefer_ipv6",
     "cache_capacity": 4096,
     "final": "dns_proxy"
   },
