@@ -76,8 +76,7 @@
       },
       {
         "type": "local",
-        "tag": "dns_local",
-        "prefer_go": true
+        "tag": "dns_local"
       },
       {
         "tag": "dns_alidns",
