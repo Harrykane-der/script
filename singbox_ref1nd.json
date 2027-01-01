@@ -903,7 +903,7 @@
         ],
         "action": "hijack-dns"
       },
-      {
+       {
         "network": [
           "icmp",
           "udp"
@@ -913,7 +913,7 @@
       {
         "network": "icmp",
         "outbound": "🇨🇳 Direct"
-      },
+      },     
       {
         "rule_set": [
           "telegram_domain",
