@@ -583,7 +583,7 @@
       "tag": "🎮 Game",
       "fallback": {
         "enabled": true,
-        "max_delay": "100ms"
+        "max_delay": "1000ms"
       },
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
