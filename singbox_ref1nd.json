@@ -108,20 +108,6 @@
         "detour": "🚀 Proxy"
       },
       {
-        "tag": "dns_game_1",
-        "type": "tls",
-        "server": "unfiltered.adguard-dns.com",
-        "domain_resolver": "dns_hosts",
-        "detour": "🎮 Games"
-      },
-      {
-        "tag": "dns_game_2",
-        "type": "tls",
-        "server": "dns.google",
-        "domain_resolver": "dns_hosts",
-        "detour": "🎮 Games"
-      },
-      {
         "tag": "dns_direct",
         "type": "group",
         "servers": [
@@ -135,14 +121,6 @@
         "servers": [
           "dns_google",
           "dns_adguard"
-        ]
-      },
-      {
-        "tag": "dns_game",
-        "type": "group",
-        "servers": [
-          "dns_game_1",
-          "dns_game_2"
         ]
       },
       {
@@ -193,7 +171,8 @@
           }
         ],
         "action": "route",
-        "server": "dns_game"
+        "server": "dns_fakeip",
+        "rewrite_ttl": 1
       },
       {
         "type": "logical",
