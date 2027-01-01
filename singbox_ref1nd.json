@@ -192,20 +192,6 @@
             "invert": true
           },
           {
-            "protocol": "quic"
-          }
-        ],
-        "action": "reject"
-      },
-      {
-        "type": "logical",
-        "mode": "and",
-        "rules": [
-          {
-            "rule_set": "cn_lite_domain",
-            "invert": true
-          },
-          {
             "network": "udp",
             "port": 443
           }
@@ -335,10 +321,6 @@
       ],
       "mtu": 9000,
       "dns_mode": "hijack",
-      "dns_address": [
-        "172.18.0.2",
-        "fdfe:dcba:9876::2"
-      ],
       "auto_route": true,
       "strict_route": true,
       "endpoint_independent_nat": true,
@@ -896,13 +878,6 @@
     "default_http_client": "download_remote",
     "default_domain_resolver": "dns_direct",
     "rules": [
-      {
-        "port": [
-          53,
-          853
-        ],
-        "action": "hijack-dns"
-      },
        {
         "network": [
           "icmp",
@@ -913,18 +888,25 @@
       {
         "network": "icmp",
         "outbound": "🇨🇳 Direct"
-      },     
+      },
       {
         "rule_set": [
           "telegram_domain",
           "telegram_ip"
         ],
         "invert": true,
-        "action": "sniff"
+        "action": "sniff",
+        "sniffer": [
+          "http",
+          "tls",
+          "dns",
+          "bittorrent"
+        ],
+        "timeout": "300ms"
       },
       {
-        "protocol": "dns",
-        "action": "hijack-dns"
+        "protocol": "bittorrent",
+        "outbound": "🇨🇳 Direct"
       },
       {
         "clash_mode": "Global",
@@ -935,21 +917,6 @@
         "clash_mode": "Direct",
         "action": "route",
         "outbound": "🇨🇳 Direct"
-      },
-      {
-        "rule_set": [
-          "google_fcm_domain"
-        ],
-        "action": "route",
-        "outbound": "📥 FCM"
-      },
-      {
-        "rule_set": [
-          "telegram_domain",
-          "telegram_ip"
-        ],
-        "action": "route",
-        "outbound": "✈️ Telegram"
       },
       {
         "type": "logical",
@@ -971,28 +938,19 @@
         "outbound": "🎮 Game"
       },
       {
-        "protocol": [
-          "stun",
-          "dtls"
+        "rule_set": [
+          "google_fcm_domain"
         ],
-        "action": "reject"
+        "action": "route",
+        "outbound": "📥 FCM"
       },
       {
-        "type": "logical",
-        "mode": "and",
-        "rules": [
-          {
-            "rule_set": [
-              "cn_lite_domain",
-              "cn_ip"
-            ],
-            "invert": true
-          },
-          {
-            "protocol": "quic"
-          }
+        "rule_set": [
+          "telegram_domain",
+          "telegram_ip"
         ],
-        "action": "reject"
+        "action": "route",
+        "outbound": "✈️ Telegram"
       },
       {
         "type": "logical",
