@@ -1,5 +1,5 @@
 {
-  "$schema": "https://v6.gh-proxy.org/https://github.com/reF1nd/sing-box/reF1nd-testing/docs/schema.json",
+  "$schema": "https://ref1nd.github.io/sing-box-docs/schema.json",
   "log": {
     "level": "error",
     "timestamp": true
@@ -235,32 +235,31 @@
         "action": "evaluate",
         "server": "dns_alidns",
         "tag": "dns_evaluate_alidns",
-        "client_subnet": "39.144.162.180"
+        "client_subnet": "36.161.52.0"
       },
       {
         "action": "evaluate",
         "server": "dns_dnspod",
         "tag": "dns_evaluate_dnspod",
-        "client_subnet": "39.144.162.180"
+        "client_subnet": "36.161.52.0"
       },
       {
         "action": "evaluate",
         "server": "dns_adguard",
         "tag": "dns_evaluate_adguard",
-        "client_subnet": "39.144.162.180"
+        "client_subnet": "36.161.52.0"
       },
       {
         "action": "evaluate",
         "server": "dns_google",
         "tag": "dns_evaluate_google",
-        "client_subnet": "39.144.162.180"
+        "client_subnet": "36.161.52.0"
       },
       {
         "rule_set": [
           "cn_ip"
         ],
-        "action": "route",
-        "server": "dns_local",
+        "action":"respond",
         "match_response": "dns_evaluate_alidns",
         "race": true
       },
@@ -268,8 +267,7 @@
         "rule_set": [
           "cn_ip"
         ],
-        "action": "route",
-        "server": "dns_local",
+        "action":"respond",
         "match_response": "dns_evaluate_dnspod",
         "race": true
       },
@@ -277,8 +275,7 @@
         "rule_set": [
           "cn_ip"
         ],
-        "action": "route",
-        "server": "dns_local",
+        "action":"respond",
         "match_response": "dns_evaluate_adguard",
         "race": true
       },
@@ -286,8 +283,7 @@
         "rule_set": [
           "cn_ip"
         ],
-        "action": "route",
-        "server": "dns_local",
+        "action":"respond",
         "match_response": "dns_evaluate_google",
         "race": true
       },
@@ -327,6 +323,10 @@
       "auto_route": true,
       "strict_route": true,
       "endpoint_independent_nat": true,
+      "udp_timeout": "5m",
+      "udp_mapping": "address_dependent",
+      "udp_filtering": "endpoint_independent",
+      "udp_nat_max": 0,
       "platform": {
         "http_proxy": {
           "enabled": true,
@@ -427,7 +427,7 @@
     {
       "type": "selector",
       "tag": "🌐 Google",
-      "default": "🇭🇰 HK",
+      "default": "🇯🇵 JP",
       "outbounds": [
         "🚀 Proxy",
         "🇭🇰 HK",
@@ -546,7 +546,7 @@
     {
       "type": "selector",
       "tag": "📦 Github",
-      "default": "🇭🇰 HK",
+      "default": "🇯🇵 JP",
       "outbounds": [
         "🚀 Proxy",
         "🇭🇰 HK",
